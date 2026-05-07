@@ -1,0 +1,7 @@
+{
+  "name": "Interview Coach AI",
+  "description": "Un coach vocale in tempo reale per colloqui di lavoro che utilizza Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
